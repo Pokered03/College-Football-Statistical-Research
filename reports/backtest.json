@@ -1,93 +1,93 @@
 {
-  "n": 1437,
-  "brier": 0.2066090145962483,
+  "n": 1439,
+  "brier": 0.2066758032962641,
   "baseline_brier": 0.25,
-  "accuracy": 0.6743215031315241,
-  "margin_mae": 14.53042513750398,
-  "total_mae": 13.423508048816013,
-  "ece": 0.044515604787770474,
+  "accuracy": 0.6740792216817234,
+  "margin_mae": 14.524599429779336,
+  "total_mae": 13.418865498445475,
+  "ece": 0.044692980246563124,
   "calibration_bins": [
     {
       "lower": 0.0,
       "n": 11,
-      "predicted": 0.06858148178439007,
+      "predicted": 0.06858147108216707,
       "observed": 0.0
     },
     {
       "lower": 0.1,
       "n": 45,
-      "predicted": 0.15918162662980154,
+      "predicted": 0.15918160361154032,
       "observed": 0.08888888888888889
     },
     {
       "lower": 0.2,
       "n": 105,
-      "predicted": 0.24665498865874566,
+      "predicted": 0.24665496094489217,
       "observed": 0.29523809523809524
     },
     {
       "lower": 0.3,
       "n": 144,
-      "predicted": 0.34960668656132704,
+      "predicted": 0.349606651589333,
       "observed": 0.4027777777777778
     },
     {
       "lower": 0.4,
       "n": 176,
-      "predicted": 0.4545607442540748,
+      "predicted": 0.45456070869862325,
       "observed": 0.38636363636363635
     },
     {
       "lower": 0.5,
       "n": 190,
-      "predicted": 0.554955515912484,
+      "predicted": 0.5549554833062074,
       "observed": 0.5368421052631579
     },
     {
       "lower": 0.6,
-      "n": 276,
-      "predicted": 0.6503793407908911,
-      "observed": 0.5797101449275363
+      "n": 278,
+      "predicted": 0.6505359240854891,
+      "observed": 0.579136690647482
     },
     {
       "lower": 0.7,
       "n": 224,
-      "predicted": 0.7510568034776458,
+      "predicted": 0.7510567808217405,
       "observed": 0.7410714285714286
     },
     {
       "lower": 0.8,
       "n": 195,
-      "predicted": 0.8449400354811359,
+      "predicted": 0.8449400198819259,
       "observed": 0.7948717948717948
     },
     {
       "lower": 0.9,
       "n": 71,
-      "predicted": 0.9344299054629149,
+      "predicted": 0.9344298975001449,
       "observed": 0.9295774647887324
     }
   ],
-  "margin_interval_80_coverage": 0.7940153096729298,
+  "margin_interval_80_coverage": 0.7943015983321752,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 1972,
   "calibration_through": "2025-11-08",
   "test_from": "2025-11-11",
-  "test_through": "2026-11-21",
-  "oos_games": 3409,
+  "test_through": "2026-11-24",
+  "oos_games": 3411,
   "calibrator": {
-    "intercept": -0.7900170551323397,
-    "slope": 1.4318908600406821
+    "intercept": -0.7900172081401164,
+    "slope": 1.431890879640001
   },
-  "margin_sd": 17.22382294080681,
-  "margin_q10": -26.24238178860224,
-  "margin_q90": 18.289105826988685,
-  "total_q10": -20.00688885841633,
-  "total_q90": 21.966373726928598,
-  "baseline_margin_mae": 16.41809237985438,
-  "baseline_total_mae": 14.08992835617633,
+  "margin_sd": 17.223822944737638,
+  "margin_q10": -26.242381782920614,
+  "margin_q90": 18.28910582698886,
+  "total_q10": -20.00688885840715,
+  "total_q90": 21.9663737262106,
+  "baseline_margin_mae": 16.403674155229453,
+  "baseline_total_mae": 14.087243731256962,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -110,11 +110,11 @@
   },
   "early": {
     "n": 1032,
-    "margin_mae": 14.722309802974594
+    "margin_mae": 14.722309803307335
   },
   "late": {
-    "n": 405,
-    "margin_mae": 14.041474582527004
+    "n": 407,
+    "margin_mae": 14.023279760293104
   },
-  "generated_at": "2026-11-24T20:52:28.801958+00:00"
+  "generated_at": "2026-11-25T20:10:05.893788+00:00"
 }
