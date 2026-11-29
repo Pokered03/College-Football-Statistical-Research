@@ -1,11 +1,11 @@
 {
-  "n": 1453,
-  "brier": 0.20629409424139591,
+  "n": 1515,
+  "brier": 0.2057570708223763,
   "baseline_brier": 0.25,
-  "accuracy": 0.6758430832759807,
-  "margin_mae": 14.476116726701074,
-  "total_mae": 13.437545509463215,
-  "ece": 0.042993935116473814,
+  "accuracy": 0.6792079207920793,
+  "margin_mae": 14.428383561194094,
+  "total_mae": 13.365935597332793,
+  "ece": 0.04116160001884553,
   "calibration_bins": [
     {
       "lower": 0.0,
@@ -15,68 +15,68 @@
     },
     {
       "lower": 0.1,
-      "n": 45,
-      "predicted": 0.15918160361154032,
-      "observed": 0.08888888888888889
+      "n": 50,
+      "predicted": 0.15853694426717618,
+      "observed": 0.08
     },
     {
       "lower": 0.2,
-      "n": 108,
-      "predicted": 0.2469915520088555,
-      "observed": 0.28703703703703703
+      "n": 114,
+      "predicted": 0.24736626981380114,
+      "observed": 0.2982456140350877
     },
     {
       "lower": 0.3,
-      "n": 144,
-      "predicted": 0.349606651589333,
-      "observed": 0.4027777777777778
+      "n": 153,
+      "predicted": 0.34989122982628973,
+      "observed": 0.40522875816993464
     },
     {
       "lower": 0.4,
-      "n": 179,
-      "predicted": 0.45388090758586097,
-      "observed": 0.3854748603351955
+      "n": 189,
+      "predicted": 0.45343707108854786,
+      "observed": 0.38095238095238093
     },
     {
       "lower": 0.5,
-      "n": 192,
-      "predicted": 0.5548872738318337,
-      "observed": 0.5416666666666666
+      "n": 203,
+      "predicted": 0.5557052228262181,
+      "observed": 0.5566502463054187
     },
     {
       "lower": 0.6,
-      "n": 279,
-      "predicted": 0.6506636782204785,
-      "observed": 0.5806451612903226
+      "n": 286,
+      "predicted": 0.6506514534466942,
+      "observed": 0.5874125874125874
     },
     {
       "lower": 0.7,
-      "n": 227,
-      "predicted": 0.7508424907611849,
-      "observed": 0.7444933920704846
+      "n": 236,
+      "predicted": 0.7508837658506655,
+      "observed": 0.7457627118644068
     },
     {
       "lower": 0.8,
-      "n": 197,
-      "predicted": 0.8450106164631457,
-      "observed": 0.7918781725888325
+      "n": 200,
+      "predicted": 0.8449140520657997,
+      "observed": 0.795
     },
     {
       "lower": 0.9,
-      "n": 71,
-      "predicted": 0.9344298975001449,
-      "observed": 0.9295774647887324
+      "n": 73,
+      "predicted": 0.9348294864903998,
+      "observed": 0.9315068493150684
     }
   ],
-  "margin_interval_80_coverage": 0.7962835512732278,
+  "margin_interval_80_coverage": 0.7960396039603961,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 1972,
   "calibration_through": "2025-11-08",
   "test_from": "2025-11-11",
-  "test_through": "2026-11-27",
-  "oos_games": 3425,
+  "test_through": "2026-11-28",
+  "oos_games": 3487,
   "calibrator": {
     "intercept": -0.7900172081401164,
     "slope": 1.431890879640001
@@ -86,8 +86,8 @@
   "margin_q90": 18.28910582698886,
   "total_q10": -20.00688885840715,
   "total_q90": 21.9663737262106,
-  "baseline_margin_mae": 16.375008334050364,
-  "baseline_total_mae": 14.11393236701911,
+  "baseline_margin_mae": 16.367876276688353,
+  "baseline_total_mae": 14.073326997488994,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -109,12 +109,12 @@
     }
   },
   "early": {
-    "n": 1032,
-    "margin_mae": 14.722309803307335
+    "n": 1034,
+    "margin_mae": 14.704189222160531
   },
   "late": {
-    "n": 421,
-    "margin_mae": 13.872622059105677
+    "n": 481,
+    "margin_mae": 13.835487400197636
   },
-  "generated_at": "2026-11-28T18:27:44.517821+00:00"
+  "generated_at": "2026-11-29T18:51:41.512863+00:00"
 }
