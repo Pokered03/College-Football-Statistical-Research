@@ -1,11 +1,11 @@
 {
-  "n": 1534,
-  "brier": 0.20568218662126334,
+  "n": 1535,
+  "brier": 0.20559345603439888,
   "baseline_brier": 0.25,
-  "accuracy": 0.6786179921773142,
-  "margin_mae": 14.394576203105025,
-  "total_mae": 13.370053670073746,
-  "ece": 0.03838040329993122,
+  "accuracy": 0.6788273615635179,
+  "margin_mae": 14.404253361772525,
+  "total_mae": 13.36534467872344,
+  "ece": 0.03818367861548208,
   "calibration_bins": [
     {
       "lower": 0.0,
@@ -51,9 +51,9 @@
     },
     {
       "lower": 0.7,
-      "n": 238,
-      "predicted": 0.7508443660917956,
-      "observed": 0.7436974789915967
+      "n": 239,
+      "predicted": 0.7507839629394052,
+      "observed": 0.7447698744769874
     },
     {
       "lower": 0.8,
@@ -68,15 +68,15 @@
       "observed": 0.9315068493150684
     }
   ],
-  "margin_interval_80_coverage": 0.7953063885267275,
+  "margin_interval_80_coverage": 0.7947882736156352,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 1972,
   "calibration_through": "2025-11-08",
   "test_from": "2025-11-11",
-  "test_through": "2026-12-05",
-  "oos_games": 3506,
+  "test_through": "2026-12-11",
+  "oos_games": 3507,
   "calibrator": {
     "intercept": -0.7900172081401164,
     "slope": 1.431890879640001
@@ -86,8 +86,8 @@
   "margin_q90": 18.28910582698886,
   "total_q10": -20.00688885840715,
   "total_q90": 21.9663737262106,
-  "baseline_margin_mae": 16.32600105206451,
-  "baseline_total_mae": 14.102160154067477,
+  "baseline_margin_mae": 16.338697756624697,
+  "baseline_total_mae": 14.096029047634364,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -113,8 +113,8 @@
     "margin_mae": 14.704189222160531
   },
   "late": {
-    "n": 500,
-    "margin_mae": 13.754296479698239
+    "n": 501,
+    "margin_mae": 13.785224061091498
   },
-  "generated_at": "2026-12-12T03:42:40.210235+00:00"
+  "generated_at": "2026-12-13T02:18:21.645856+00:00"
 }
