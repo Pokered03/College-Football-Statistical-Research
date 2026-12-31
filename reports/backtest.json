@@ -1,93 +1,93 @@
 {
-  "n": 1572,
-  "brier": 0.2065255660657316,
+  "n": 1575,
+  "brier": 0.20692200573860042,
   "baseline_brier": 0.25,
-  "accuracy": 0.6730279898218829,
-  "margin_mae": 14.39047405050934,
-  "total_mae": 13.311836891729817,
-  "ece": 0.0367282717866573,
+  "accuracy": 0.6723809523809524,
+  "margin_mae": 14.408801722435255,
+  "total_mae": 13.308397037055826,
+  "ece": 0.03746404194815909,
   "calibration_bins": [
     {
       "lower": 0.0,
       "n": 11,
-      "predicted": 0.06858147108216707,
+      "predicted": 0.06858148178439007,
       "observed": 0.0
     },
     {
       "lower": 0.1,
       "n": 52,
-      "predicted": 0.15761769573426,
+      "predicted": 0.15761771861654805,
       "observed": 0.07692307692307693
     },
     {
       "lower": 0.2,
-      "n": 119,
-      "predicted": 0.24710747957207405,
-      "observed": 0.2857142857142857
+      "n": 122,
+      "predicted": 0.2470229112856445,
+      "observed": 0.29508196721311475
     },
     {
       "lower": 0.3,
       "n": 166,
-      "predicted": 0.3507948280880209,
+      "predicted": 0.3507948631365643,
       "observed": 0.43373493975903615
     },
     {
       "lower": 0.4,
       "n": 202,
-      "predicted": 0.45245807016440953,
+      "predicted": 0.4524581059711111,
       "observed": 0.4158415841584158
     },
     {
       "lower": 0.5,
       "n": 210,
-      "predicted": 0.5550618041310972,
+      "predicted": 0.5550618371245076,
       "observed": 0.5523809523809524
     },
     {
       "lower": 0.6,
       "n": 294,
-      "predicted": 0.6503352491188946,
+      "predicted": 0.6503352796005089,
       "observed": 0.5952380952380952
     },
     {
       "lower": 0.7,
       "n": 242,
-      "predicted": 0.7503120737700163,
+      "predicted": 0.7503120967112735,
       "observed": 0.7479338842975206
     },
     {
       "lower": 0.8,
       "n": 203,
-      "predicted": 0.8445709939526548,
+      "predicted": 0.8445710096481465,
       "observed": 0.7980295566502463
     },
     {
       "lower": 0.9,
       "n": 73,
-      "predicted": 0.9348294864903998,
+      "predicted": 0.9348294943920207,
       "observed": 0.9315068493150684
     }
   ],
-  "margin_interval_80_coverage": 0.7951653944020356,
+  "margin_interval_80_coverage": 0.7942857142857143,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 1972,
   "calibration_through": "2025-11-08",
   "test_from": "2025-11-11",
-  "test_through": "2026-12-29",
-  "oos_games": 3544,
+  "test_through": "2026-12-30",
+  "oos_games": 3547,
   "calibrator": {
-    "intercept": -0.7900172081401164,
-    "slope": 1.431890879640001
+    "intercept": -0.7900170551323397,
+    "slope": 1.4318908600406821
   },
-  "margin_sd": 17.223822944737638,
-  "margin_q10": -26.242381782920614,
-  "margin_q90": 18.28910582698886,
-  "total_q10": -20.00688885840715,
-  "total_q90": 21.9663737262106,
-  "baseline_margin_mae": 16.320305931981952,
-  "baseline_total_mae": 14.029236334729319,
+  "margin_sd": 17.22382294080681,
+  "margin_q10": -26.24238178860224,
+  "margin_q90": 18.289105826988685,
+  "total_q10": -20.00688885841633,
+  "total_q90": 21.966373726928598,
+  "baseline_margin_mae": 16.332394236597484,
+  "baseline_total_mae": 14.022352233133626,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -110,11 +110,11 @@
   },
   "early": {
     "n": 1034,
-    "margin_mae": 14.704189222160531
+    "margin_mae": 14.70418922174068
   },
   "late": {
-    "n": 538,
-    "margin_mae": 13.787534482689017
+    "n": 541,
+    "margin_mae": 13.84423485684965
   },
-  "generated_at": "2026-12-30T18:00:09.968368+00:00"
+  "generated_at": "2026-12-31T18:08:47.100536+00:00"
 }
